@@ -6,6 +6,8 @@ Fix: 버그 수정
 
 Design: CSS 등 사용자 UI 디자인 변경
 
+Git: 깃 관련 사항
+
 !BREAKING CHANGE: 커다란 API 변경의 경우
 
 !HOTFIX: 급하게 치명적인 버그를 고쳐야하는 경우
