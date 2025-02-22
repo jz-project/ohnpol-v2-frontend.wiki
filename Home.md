@@ -29,12 +29,3 @@ Production Code 변경 없음
 
 [Remove] 파일을 삭제하는 작업만 수행한 경우
 
-----------naming convention------------
-
-컴포넌트는 파스칼 케이스
-
-변수명은 카멜케이스
-
-page는 파일명 xxx.page.ts
-
-component는 파일명 xxx.index.ts
