@@ -49,7 +49,7 @@
 
 </details>
 
-## Ground Rule
+## Rules
 
 - [코딩 컨벤션]()
 - [커밋 컨벤션]()
