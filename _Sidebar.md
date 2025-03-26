@@ -7,7 +7,7 @@
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
 
-- [2월 16일 일요일]()
+- [2월 16일 일요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250216-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
