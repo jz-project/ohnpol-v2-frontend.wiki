@@ -1,10 +1,8 @@
 # [Home](https://github.com/jz-project/ohnpol-v2-frontend/wiki)
 
-## [Backlog]
-<details>
+## Backlog
 - [프론트엔드](https://github.com/orgs/jz-project/projects/3)
 - [백엔드](https://github.com/orgs/jz-project/projects/2)
-</details>
 
 ## Progress
 
