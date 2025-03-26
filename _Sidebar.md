@@ -5,7 +5,7 @@
 ## Progress
 
 <details>
-    <summary> 🗣 데일리 스크럼 </summary>
+    <summary> 👾 데일리 스크럼 </summary>
 
 - [2월 16일 일요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250216-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2월 20일 목요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250220-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -30,7 +30,7 @@
 </details>
 
 <details>
-    <summary>🙋‍♂️ 주간 스프린트 회의</summary>  
+    <summary>🏃‍➡️ 주간 스프린트 회의</summary>  
     
 - Week1
 - Week2()
@@ -40,7 +40,7 @@
 </details>
 
 <details>
-    <summary>🤦‍♂️ 주간 스프린트 회고</summary>
+    <summary>🏃‍➡️ 주간 스프린트 회고</summary>
 
 - [Week1]()
 - [Week2]()
