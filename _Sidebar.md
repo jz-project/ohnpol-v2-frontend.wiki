@@ -29,6 +29,7 @@
 - [3월 22일 토요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250322-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 23일 일요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250323-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 25일 화요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250325-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 27일 목요일](https://github.com/jz-project/ohnpol-v2-frontend/wiki/250327-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
