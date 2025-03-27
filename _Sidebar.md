@@ -36,20 +36,16 @@
 <details>
     <summary>🏃‍➡️ 주간 스프린트 회의</summary>  
     
-- Week1
-- Week2()
-- Week3()
-- Week4()
+- [Week1](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+- [Week1.5](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1.5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C)
 
 </details>
 
 <details>
     <summary>🏃‍➡️ 주간 스프린트 회고</summary>
 
-- [Week1]()
-- [Week2]()
-- Week3
-- Week4
+- [Week1](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+- [Week1.5](https://github.com/jz-project/ohnpol-v2-frontend/wiki/Week1.5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%B0%8F-%ED%9A%8C)
 
 </details>
 
